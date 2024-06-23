@@ -1,5 +1,3 @@
-# Home
-
 **¡Bienvenido a la documentación de este clon del buscaminas! 💣**
 
 **Introducción:**
@@ -13,6 +11,8 @@ Descubrir todas las casillas libres de minas lo más rápido posible. Al hacer c
 
 ![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac)
 
-### La esencia del juego radica en la toma de decisiones informada, el razonamiento lógico y la capacidad de asumir riesgos calculados.
+<hr>
+<p align="center">La esencia del juego radica en la toma de decisiones informada, el razonamiento lógico y la capacidad de asumir riesgos calculados.</p>
+<hr>
 
-Siéntete libre de hurgar en cada una de las secciones de esta wiki ![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac).
+Siéntase libre de hurgar en cada una de las secciones de esta wiki e ir descubriendo el funcionamiento de este proyecto![TileMine](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/c699f8d8-4402-4bd1-b13c-8858856fd4ac).
