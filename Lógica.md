@@ -45,4 +45,9 @@ Representa el tablero de juego.
 
 Métodos estáticos dentro de Board como is_inside (verifica si una posición está dentro del tablero) y check_neighbours (cuenta minas adyacentes).
 
+## settings.py
+
+- Descripción: Archivo de configuración que contiene variables globales y ajustes personalizables para el juego.
+- Funcionalidades Clave: Definición de constantes como tamaño del tablero (ROWS y COLS), número de minas (AMOUNT_MINES), y colores (BGCOLOUR).
+
 # Diagramas de flujo
