@@ -1,1 +1,2 @@
-💣💥
+Para matar el rato.
+💣💥💣💥💣💥💣💥
