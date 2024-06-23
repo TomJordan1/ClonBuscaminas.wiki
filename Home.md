@@ -1,4 +1,6 @@
-# **¡Bienvenido a la documentación de este clon del buscaminas! 💣**
+# Home
+
+**¡Bienvenido a la documentación de este clon del buscaminas! 💣**
 
 **Introducción:**
 El Buscaminas es un clásico juego de lógica y estrategia en el que el jugador debe despejar un campo minado sin detonar ninguna mina. El tablero se compone de una cuadrícula de casillas, algunas de las cuales contienen minas ocultas. 
