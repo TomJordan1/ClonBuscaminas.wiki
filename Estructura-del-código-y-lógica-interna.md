@@ -1,5 +1,3 @@
-# Estructura del código y lógica interna
-
 Esta separación clara entre main.py y sprites.py ayuda a organizar el proyecto de manera estructurada y facilita la comprensión y modificación del juego de Buscaminas. main.py se centra en la gestión del ciclo de vida del juego y la interacción con el usuario, mientras que sprites.py se encarga de la representación visual del tablero y la lógica de juego subyacente. Esto permite a los estudiantes explorar y aprender tanto la programación de juegos en Pygame como los principios de diseño de software modular y eficiente.
 
 ## Archivo main.py
