@@ -13,5 +13,5 @@ Si se descubre una casilla con una mina se pierde la partida.
 Se puede poner una marca en las casillas que el jugador piensa que hay minas para ayudar a descubrir la que están cerca.
 <hr>
 
-Si gusta de una explicación más extensa, se recomienda entrar al siguiente link:
+Si gusta de una explicación más extensa, se recomienda entrar al siguiente enlace externo:
 https://buscaminas-pro.com/introducci%C3%B3n/
