@@ -12,4 +12,4 @@ Asegúrate de tener instaladas todas las dependencias y de seguir correctamente 
 Sí, puedes reemplazar las imágenes en el directorio `assets/` con tus propias imágenes personalizadas para las casillas.
 
 ## ¿Es normal que con un número pequeño de minas y casillas se gane al presionar cualquiera?
-No, es un bug que no se pudo corregir y que no ocurre con frecuencia. Aunque se recomienda utilizar tableros de 10x10 o más y mínimo 10 minas para evitar posibles inconvenientes.
+Lamentablemente sí, es un bug que no se pudo corregir. Aunque como solución provisional se recomienda utilizar tableros de 10x10 o más y mínimo 10 minas para evitar posibles inconvenientes.
