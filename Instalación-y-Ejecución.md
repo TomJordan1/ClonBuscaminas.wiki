@@ -21,9 +21,9 @@ Esto descargará e instalará Pygame y todas sus dependencias necesarias.
 
 # Instalación y ejecución
 
-Descargar los archivos del proyecto desde el repositorio de GitHub. Coloca los archivos en una carpeta de tu elección.
+- Descargar los archivos del proyecto desde el repositorio de GitHub. Coloca los archivos en una carpeta de tu elección.
 
-La estructura del proyecto debería verse similar a esta:
+- La estructura del proyecto debería verse similar a esta:
 
 ```
 Copiar código
@@ -36,18 +36,46 @@ Copiar código
 ├── README.md       # Información del proyecto
 └── requirements.txt# Dependencias del proyecto
 ```
-Navegar a la carpeta del proyecto usando la terminal.
+- Navegar a la carpeta del proyecto usando la terminal.
 
 ```
 cd ruta/a/la/carpeta/del/proyecto
 ```
-Ejecutar el juego con Python:
+- Ejecutar el juego con Python:
 
 ```
 python main.py
 ```
 
-Si todo está configurado correctamente, deberías ver la ventana del juego Buscaminas aparecer.
+Si todo está configurado correctamente, deberías ver la ventana del juego Buscaminas aparecer. Se pueden cambiar con ciertas limitaciones que se indica en "Estructura del código y lógica interna".
+<br><br>
+Por defecto, el archivo "settings.py" se establece así:
+```
+TILESIZE = 32
+# Tamaño de cada casilla
+
+ROWS = 20
+# Número de filas en el tablero
+
+COLS = 20
+# Número de columnas en el tablero
+
+AMOUNT_MINES = 15
+# Cantidad de minas en el tablero
+
+WIDTH = TILESIZE * ROWS
+# Ancho de la pantalla del juego
+
+HEIGHT = TILESIZE * COLS
+# Altura de la pantalla del juego
+
+FPS = 60
+# Velocidad de fotogramas por segundo
+
+TITLE = "Buscaminas"
+# Título de la ventana del juego
+```
+
 
 
 # Solución de Problemas Comunes
