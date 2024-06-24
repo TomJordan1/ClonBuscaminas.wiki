@@ -616,5 +616,13 @@ tile_mine = pygame.transform.scale(pygame.image.load(os.path.join("assets", "Til
 ```
 
 - Funcionalidades Clave: Definición de constantes como tamaño del tablero (ROWS y COLS), número de minas (AMOUNT_MINES), y colores (BGCOLOUR).
+- Recomendaciones: Al momento de personalizar la configuración del juego, hay que considerar números enteros positivos. Se debe evitar que el número de minas sea mayor al número de casillas. Si no se forman cuadrados con las filas y columnas, el programa puede bloquearse.
 
 # Diagramas de flujo
+
+main.py
+![T4 5 - Ética y Filosofía Política (1) 1 of 1](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/4f29df09-cfa6-456f-a158-fd6b2822138c)
+<br>
+sprites.py
+![Pérez López Tom Jordan - T9 (1) 1 of 1](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/4d7035e0-b1cb-4fb0-901c-309650b7cb66)
+
