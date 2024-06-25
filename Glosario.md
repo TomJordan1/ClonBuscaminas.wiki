@@ -140,3 +140,10 @@ Clase utilizada para crear objetos de fuente para renderizar texto.
 ### pygame.draw.rect:
 
 Función utilizada para dibujar un rectángulo en una superficie.
+
+***
+Para entender a cabalidad cada concepto, se sugiere consultar las siguientes páginas externas:
+- https://www.w3schools.com/python/default.asp
+- https://docs.python.org/es/3/index.html
+- https://www.pygame.org/docs/
+***
