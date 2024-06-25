@@ -12,10 +12,14 @@
 <br>
 **Obs.** Si en `settings.py` designamos muchas casillas, el programa puede resultar muy inestable.
 
-### Pantalla de perdida
+***
+
+### Pantalla de reinicio :(
 
 ![image](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/a2e6904d-715b-4a53-91e9-8ceed7f874e9)
 
+
+***
 
 ### Gameplay
 
