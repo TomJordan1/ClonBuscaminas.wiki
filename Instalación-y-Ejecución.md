@@ -26,25 +26,26 @@ Esto descargará e instalará Pygame y todas sus dependencias necesarias.
 - La estructura del proyecto debería verse similar a esta:
 
 ```
-Copiar código
-/buscaminas
+/ClonBuscaminas
 │
 ├── /assets         # Archivos de imagen
 ├── main.py         # Archivo principal para ejecutar el juego
 ├── settings.py     # Configuración del juego
-├── sprites.py      # Definición de las clases y lógica del juego
-├── README.md       # Información del proyecto
-└── requirements.txt# Dependencias del proyecto
+├── sprites.py      # Definición de las clases y lógica del juego 
+├── perder.wav      # Archivo de sonido en formato .wav 
+├── ganar.wav      # Archivo de sonido en formato .wav 
+├── wow.wav      # Archivo de sonido en formato .wav
+└── README.md       # Información del proyecto
 ```
 - Navegar a la carpeta del proyecto usando la terminal.
 
 ```
-cd ruta/a/la/carpeta/del/proyecto
+cd ruta-a-la-carpeta-del-proyecto
 ```
 - Ejecutar el juego con Python:
 
 ```
-python main.py
+Hacer doble click en el archivo "main.py"
 ```
 
 Si todo está configurado correctamente, deberías ver la ventana del juego Buscaminas aparecer. Se pueden cambiar con ciertas limitaciones que se indica en "Estructura del código y lógica interna".
@@ -108,6 +109,6 @@ pip install pygame
 
 Asegúrate de que todas las imágenes en la carpeta /assets están en el lugar correcto y que las rutas en settings.py son correctas.
 
-### Errores en el código:
+### Errores en el código o configuración errónea:
 
 Revisa los mensajes de error en la terminal. Estos pueden proporcionar pistas sobre qué parte del código está fallando.
