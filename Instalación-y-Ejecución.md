@@ -37,7 +37,7 @@ Esto descargará e instalará Pygame y todas sus dependencias necesarias.
 ├── wow.wav      # Archivo de sonido en formato .wav
 └── README.md       # Información del proyecto
 ```
-- Navegar a la carpeta del proyecto usando la terminal.
+- Navegar a la carpeta del proyecto usando la terminal/símbolo del sistema/CMD.
 
 ```
 cd ruta-a-la-carpeta-del-proyecto
@@ -45,10 +45,10 @@ cd ruta-a-la-carpeta-del-proyecto
 - Ejecutar el juego con Python:
 
 ```
-Hacer doble click en el archivo "main.py"
+python main.py
 ```
 
-Si todo está configurado correctamente, deberías ver la ventana del juego Buscaminas aparecer. Se pueden cambiar con ciertas limitaciones que se indica en "Estructura del código y lógica interna".
+Si todo está configurado correctamente, deberías ver la ventana del juego Buscaminas aparecer. Se pueden cambiar con ciertas limitaciones que se indica en `Estructura del código y lógica interna`.
 <br><br>
 Por defecto, el archivo "settings.py" se establece así:
 ```
@@ -77,6 +77,7 @@ TITLE = "Buscaminas"
 # Título de la ventana del juego
 ```
 
+Si desea ver el archivo completo, descargue el código o acceda a `Estructura del código y lógica interna`.
 
 
 # Solución de Problemas Comunes
