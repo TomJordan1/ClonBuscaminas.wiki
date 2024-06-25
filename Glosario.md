@@ -62,6 +62,8 @@ Función en Python que genera una secuencia de números, utilizada comúnmente e
 ### Dunder Method:
 
 Métodos especiales en Python que comienzan y terminan con dobles guiones bajos (__). Ejemplo: __init__, __repr__.
+***
+
 # Glosario de Terminología Relacionada a Pygame
 ### Pygame:
 
