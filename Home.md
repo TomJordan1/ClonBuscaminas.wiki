@@ -21,5 +21,16 @@ Descubrir todas las casillas libres de minas lo más rápido posible. Al hacer c
 <p align="center">La esencia del juego radica en la toma de decisiones informada, el razonamiento lógico y la capacidad de asumir riesgos calculados.</p>
 <hr>
 
+**Índice**
+- [Reglas básicas](https://github.com/TomJordan1/ClonBuscaminas/wiki/0.-Reglas-b%C3%A1sicas)
+- [Capturas de pantalla](https://github.com/TomJordan1/ClonBuscaminas/wiki/1.-Capturas-de-pantalla)
+- [Instalación y ejecución](https://github.com/TomJordan1/ClonBuscaminas/wiki/2.-Instalaci%C3%B3n-y-Ejecuci%C3%B3n)
+- [Estructura del código y lógica interna](https://github.com/TomJordan1/ClonBuscaminas/wiki/3.-Estructura-del-c%C3%B3digo-y-l%C3%B3gica-interna)
+- [Pruebas](https://github.com/TomJordan1/ClonBuscaminas/wiki/4.-Pruebas)
+- [Glosario](https://github.com/TomJordan1/ClonBuscaminas/wiki/5.-Glosario)
+- [Preguntas frecuentes](https://github.com/TomJordan1/ClonBuscaminas/wiki/6.-Preguntas-frecuentes)
+
+<br>
+
 Siéntase libre de hurgar en cada una de las secciones de esta wiki e ir descubriendo el funcionamiento de este proyecto!
 ![TileFlag](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/b204c3d7-bd7f-4caf-968e-e8c9e557a079).
