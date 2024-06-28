@@ -38,3 +38,10 @@ Descubrir todas las casillas libres de minas lo más rápido posible. Al hacer c
 
 ¡Siéntase libre de hurgar en cada una de las secciones de esta wiki e ir descubriendo el funcionamiento de este proyecto!
 ![TileFlag](https://github.com/TomJordan1/ClonBuscaminas/assets/166270855/b204c3d7-bd7f-4caf-968e-e8c9e557a079).
+
+
+# Créditos
+Este proyecto se hizo a partir del tutorial:
+https://youtu.be/n0jZRlhLtt0?si=IdijGBIgX79Ma7vy
+El audio "Wow" se extrajo del siguiente vídeo: 
+https://youtu.be/U9Cbr1etYOw?si=OAP0Vz2u8crDoI5l
