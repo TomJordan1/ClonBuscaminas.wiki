@@ -41,7 +41,7 @@ Descubrir todas las casillas libres de minas lo más rápido posible. Al hacer c
 
 
 # Créditos
-Este proyecto se hizo a partir del tutorial:
-https://youtu.be/n0jZRlhLtt0?si=IdijGBIgX79Ma7vy
-El audio "Wow" se extrajo del siguiente vídeo: 
-https://youtu.be/U9Cbr1etYOw?si=OAP0Vz2u8crDoI5l
+- Este proyecto se hizo a partir del tutorial: <br>
+https://youtu.be/n0jZRlhLtt0?si=IdijGBIgX79Ma7vy <br>
+- El audio "Wow" se extrajo del siguiente vídeo: <br>
+https://youtu.be/U9Cbr1etYOw?si=OAP0Vz2u8crDoI5l <br>
